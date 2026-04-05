@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=Gadget
+comment0.text=\r\n\ Write\ a\ description\ of\ class\ Gadget\ here.\r\n\r\n\ @author\ (your\ name)\r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=model1\ price1\ weight1\ size1
+comment1.target=Gadget(java.lang.String,\ double,\ int,\ java.lang.String)
+comment2.params=
+comment2.target=java.lang.String\ displayModel()
+comment3.params=
+comment3.target=double\ displayPrice()
+comment4.params=
+comment4.target=int\ displayWeight()
+comment5.params=
+comment5.target=java.lang.String\ displaySize()
+comment6.params=
+comment6.target=void\ display()
+numComments=7

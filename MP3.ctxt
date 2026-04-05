@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=MP3
+comment0.text=\r\n\ Write\ a\ description\ of\ class\ MP3\ here.\r\n\r\n\ @author\ (your\ name)\r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=model1\ price1\ weight1\ size1\ memory1
+comment1.target=MP3(java.lang.String,\ double,\ int,\ java.lang.String,\ int)
+comment2.params=size
+comment2.target=void\ download_music(int)
+comment3.params=size
+comment3.target=void\ delete_music(int)
+comment4.params=
+comment4.target=int\ displayMemory()
+comment5.params=
+comment5.target=void\ display()
+numComments=6
